@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "vs-anuncios-meta",
+  "displayName": "Anúncios Meta com IA — VS Marketing",
+  "version": "1.0.0",
+  "description": "Cria anúncios para Instagram e Facebook a partir de um anúncio de referência: configura as pastas, cadastra a marca (cores, fontes, tom de voz) como skill própria, gera a imagem no fal.ai e finaliza a arte no Paper. Sem programação, em qualquer idioma.",
+  "author": {
+    "name": "VS Marketing",
+    "url": "https://vsmarketing.framer.ai"
+  },
+  "homepage": "https://vsmarketing.framer.ai",
+  "license": "UNLICENSED",
+  "keywords": ["meta-ads", "instagram", "facebook", "anuncios", "brand", "fal", "paper", "ai-images"]
+}
